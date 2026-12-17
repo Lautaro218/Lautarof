@@ -1,0 +1,54 @@
+{
+  "id": "EST-0417",
+  "nombre": "Estación Faro Verde",
+  "estado": "operativa",
+  "reserva_previa": true,
+  "ultima_actualizacion": "2026-12-15",
+  "ubicacion": {
+    "direccion": "Paseo de la Concha 28",
+    "ciudad": "Donostia / San Sebastián",
+    "zona": "Centro"
+  },
+  "tarifas": {
+    "moneda": "EUR",
+    "precio_desbloqueo": 1.0,
+    "precio_por_minuto": 0.15,
+    "metodos_pago": [
+      "tarjeta",
+      "app_movil",
+      "monedero_virtual"
+    ]
+  },
+  "bicicletas": [
+    {
+      "bicicleta": {
+        "codigo": "BK-1001",
+        "modelo": "Brisa E1",
+        "tipo": "urbana"
+      },
+      "estado": "disponible",
+      "bateria_pct": 92,
+      "precio_hora": 6.5
+    },
+    {
+      "bicicleta": {
+        "codigo": "BK-1002",
+        "modelo": "Cumbre Pro",
+        "tipo": "deportiva"
+      },
+      "estado": "en_uso",
+      "bateria_pct": 48,
+      "precio_hora": 8.9
+    },
+    {
+      "bicicleta": {
+        "codigo": "BK-1003",
+        "modelo": "Carga Mar XL",
+        "tipo": "cargo"
+      },
+      "estado": "mantenimiento",
+      "bateria_pct": 12,
+      "precio_hora": 11.0
+    }
+  ]
+}
